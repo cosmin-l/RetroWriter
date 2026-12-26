@@ -3,6 +3,19 @@
 A distraction-free writing machine for screenplays and books that looks and feels like
 writing on a 1980s/90s monochrome CRT terminal. Pure Java + Swing, no dependencies.
 
+![RetroWriter in screenplay mode with CRT effects on, P3 amber phosphor](docs/screenshots/crt-amber.jpg)
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Screenplay mode, P1 green, CRT effects off](docs/screenshots/screenplay-green.png) | ![Book manuscript mode, P4 white phosphor](docs/screenshots/manuscript-white.jpg) |
+| Screenplay mode, P1 green, CRT effects off (the default) | Manuscript mode (F4), P4 white phosphor |
+| ![Main menu overlay](docs/screenshots/menu.jpg) | ![CRT & options menu, cyan terminal theme](docs/screenshots/crt-options.jpg) |
+| Main menu (Esc / F10) | CRT & options (F6), cyan terminal theme |
+| ![Help screen, violet vector theme](docs/screenshots/help.jpg) | |
+| Help (F1), violet vector theme | |
+
 ## Build & run
 
 Requires JDK 21 or newer.
